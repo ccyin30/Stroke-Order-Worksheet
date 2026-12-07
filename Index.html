@@ -1,7 +1,11 @@
 <html>
     <body>
-        <h1>Hello</h1>
-        <p>Hello World</p>
-        <button onclick="alert('Hello World')">Click Me!</button>
+        <p id="p1"></p>
+        <script>
+            function addText() {
+                document.getElementById("p1").innerHTML = "Hello World";
+            }
+        </script>
+        <button onclick="addText()">Click Me</button>
     </body>
 </html>
