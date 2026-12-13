@@ -7,21 +7,24 @@
         
         <p id="p1"></p>
         <div id = "character"></div>
+        <div id = "animation"></div>
 
         <script>
             
-
-            function addText() {
-                HanziWriter.create('character', '張', {
-                    width: 100,
-                    height: 100,
-                    padding: 5
-                });
-            }
-
-
+            var writer = 
+                HanziWriter.create('animation', '張', {
+                width: 100,
+                height: 100,
+                padding: 5,
+                showOutline : true
+            });
+            
+            
+            function addAnimation() {
+                    writer.animateCharacter();
+                };
+            
         </script>
-
-        <button onclick="addText()">Display character</button>
+        <button onclick="addAnimation()">Animate</button>
     </body>
 </html>
