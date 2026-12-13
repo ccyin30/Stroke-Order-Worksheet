@@ -6,13 +6,22 @@
     <body>
         
         <p id="p1"></p>
+        <div id = "character"></div>
 
         <script>
+            
+
             function addText() {
-                document.getElementById("p1").innerHTML = "Hello World";
+                HanziWriter.create('character', '張', {
+                    width: 100,
+                    height: 100,
+                    padding: 5
+                });
             }
+
+
         </script>
 
-        <button onclick="addText()">Click Me</button>
+        <button onclick="addText()">Display character</button>
     </body>
 </html>
